@@ -1,0 +1,56 @@
+[
+  {
+    "id": "t01",
+    "regions": [
+      "전주시"
+    ],
+    "name": "전주시 교통정보센터",
+    "category": "대중교통",
+    "summary": "시내버스 정류장·노선·도착예정시간 확인",
+    "url": "https://its.jeonju.go.kr/its/bus2.view",
+    "sourceUrl": "https://its.jeonju.go.kr/its/bus2.view",
+    "contact": null,
+    "checkedAt": "2026-12-27"
+  },
+  {
+    "id": "t02",
+    "regions": [
+      "완주군"
+    ],
+    "name": "완주군 라이브버스",
+    "category": "대중교통",
+    "summary": "완주군 마을버스 위치 및 도착예정 정보",
+    "url": "https://wanju.livebus.ai/",
+    "sourceUrl": "https://www.wanju.go.kr/news/planweb/board/view.9is?boardUid=ff8080818b024d8e018b1c99655f1226&dataUid=4028a6029bdaa74e019d2e63817b4f61",
+    "contact": null,
+    "checkedAt": "2026-12-27"
+  },
+  {
+    "id": "t03",
+    "regions": [
+      "전주시",
+      "완주군"
+    ],
+    "name": "전북광역 이동지원센터",
+    "category": "교통약자 이동 지원",
+    "summary": "이용 대상·제출서류·신청 방법 안내. 대상자 심사 필요.",
+    "url": "https://jbhp.nexict.co.kr/guide/caruse",
+    "sourceUrl": "https://jbhp.nexict.co.kr/guide/caruse",
+    "contact": null,
+    "checkedAt": "2026-12-27"
+  },
+  {
+    "id": "t04",
+    "regions": [
+      "전주시",
+      "완주군"
+    ],
+    "name": "카카오맵",
+    "category": "지도 및 길찾기",
+    "summary": "기관명이나 주소를 지도 서비스에서 검색하여 이동 경로 확인",
+    "url": "https://map.kakao.com/",
+    "sourceUrl": "https://map.kakao.com/",
+    "contact": null,
+    "checkedAt": "2026-12-27"
+  }
+]

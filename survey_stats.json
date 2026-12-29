@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-24",
+  "source": "자체 설문조사 통계 화면",
+  "regionDistribution": [
+    {
+      "region": "전주시",
+      "percent": 60
+    },
+    {
+      "region": "완주군",
+      "percent": 32.5
+    },
+    {
+      "region": "기타 지역",
+      "percent": 7.5
+    }
+  ],
+  "improvementCounts": null,
+  "note": "개선 희망사항의 막대그래프는 원자료 확인 전 공개하지 않음. 표본 편중 및 일반화 한계. 원본 응답 및 불편 경험 미포함."
+}

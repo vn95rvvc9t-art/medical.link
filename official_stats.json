@@ -1,0 +1,195 @@
+{
+  "indicator": "인구 1,000명당 의료기관 종사 의사 수",
+  "unit": "명",
+  "definition": "의료기관 종사 의사 수(치과의사·한의사 포함) / 주민등록인구 × 1,000",
+  "sourceUrl": "https://mods.go.kr/boardDownload.es?bid=5148&list_no=439378&seq=3#page=75",
+  "source": "국가데이터처 공개자료 표 19, 건강보험심사평가원 건강보험통계",
+  "checkedAt": "2026-12-27",
+  "series": [
+    {
+      "region": "전주시",
+      "values": [
+        {
+          "year": 2015,
+          "value": 3.6
+        },
+        {
+          "year": 2016,
+          "value": 3.7
+        },
+        {
+          "year": 2017,
+          "value": 3.8
+        },
+        {
+          "year": 2018,
+          "value": 3.9
+        },
+        {
+          "year": 2019,
+          "value": 3.9
+        },
+        {
+          "year": 2020,
+          "value": 3.9
+        },
+        {
+          "year": 2021,
+          "value": 4
+        },
+        {
+          "year": 2022,
+          "value": 4.1
+        },
+        {
+          "year": 2023,
+          "value": 4.2
+        },
+        {
+          "year": 2024,
+          "value": 4.1
+        }
+      ]
+    },
+    {
+      "region": "완주군",
+      "values": [
+        {
+          "year": 2015,
+          "value": 1.7
+        },
+        {
+          "year": 2016,
+          "value": 1.7
+        },
+        {
+          "year": 2017,
+          "value": 1.9
+        },
+        {
+          "year": 2018,
+          "value": 2
+        },
+        {
+          "year": 2019,
+          "value": 2
+        },
+        {
+          "year": 2020,
+          "value": 2
+        },
+        {
+          "year": 2021,
+          "value": 1.9
+        },
+        {
+          "year": 2022,
+          "value": 1.9
+        },
+        {
+          "year": 2023,
+          "value": 1.8
+        },
+        {
+          "year": 2024,
+          "value": 1.8
+        }
+      ]
+    },
+    {
+      "region": "전북특별자치도",
+      "values": [
+        {
+          "year": 2015,
+          "value": 2.8
+        },
+        {
+          "year": 2016,
+          "value": 2.8
+        },
+        {
+          "year": 2017,
+          "value": 2.9
+        },
+        {
+          "year": 2018,
+          "value": 3
+        },
+        {
+          "year": 2019,
+          "value": 3
+        },
+        {
+          "year": 2020,
+          "value": 3.1
+        },
+        {
+          "year": 2021,
+          "value": 3.1
+        },
+        {
+          "year": 2022,
+          "value": 3.1
+        },
+        {
+          "year": 2023,
+          "value": 3.2
+        },
+        {
+          "year": 2024,
+          "value": 3.1
+        }
+      ]
+    },
+    {
+      "region": "전국",
+      "values": [
+        {
+          "year": 2015,
+          "value": 2.7
+        },
+        {
+          "year": 2016,
+          "value": 2.7
+        },
+        {
+          "year": 2017,
+          "value": 2.8
+        },
+        {
+          "year": 2018,
+          "value": 2.9
+        },
+        {
+          "year": 2019,
+          "value": 3
+        },
+        {
+          "year": 2020,
+          "value": 3
+        },
+        {
+          "year": 2021,
+          "value": 3.1
+        },
+        {
+          "year": 2022,
+          "value": 3.2
+        },
+        {
+          "year": 2023,
+          "value": 3.2
+        },
+        {
+          "year": 2024,
+          "value": 3.2
+        }
+      ]
+    }
+  ],
+  "pending": [
+    "동일 기준연도 의료기관 수",
+    "의료인력 총수",
+    "인구 1,000명당 의료기관 수"
+  ]
+}

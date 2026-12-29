@@ -1,0 +1,188 @@
+[
+  {
+    "id": "jj01",
+    "region": "전주시",
+    "name": "전북대학교병원",
+    "type": "상급종합병원",
+    "address": "전북특별자치도 전주시 덕진구 건지로 20",
+    "phone": "1577-7877",
+    "departments": [
+      "내과",
+      "외과",
+      "정형외과",
+      "소아청소년과",
+      "가정의학과",
+      "치과"
+    ],
+    "sourceUrl": "https://www.jbuh.co.kr/main/sub03_04_01.do",
+    "departmentSourceUrl": "https://www.jbuh.co.kr/prog/mdcl/main/sub01_01_01/list.do",
+    "checkedAt": "2026-12-27",
+    "note": "등록 정보는 일부 진료과목을 포함하며 실제 진료 가능 여부는 방문 전 확인하세요."
+  },
+  {
+    "id": "jj02",
+    "region": "전주시",
+    "name": "예수병원",
+    "type": "종합병원",
+    "address": "전북특별자치도 전주시 완산구 서원로 365",
+    "phone": "063-230-8114",
+    "departments": [
+      "내과",
+      "정형외과",
+      "소아청소년과",
+      "치과"
+    ],
+    "sourceUrl": "https://www.jesushospital.com/office",
+    "departmentSourceUrl": "https://www.jesushospital.com/content/CONT-00061",
+    "checkedAt": "2026-12-27",
+    "note": "등록 정보는 일부 진료과목을 포함하며 실제 진료 가능 여부는 방문 전 확인하세요."
+  },
+  {
+    "id": "jj03",
+    "region": "전주시",
+    "name": "전주병원",
+    "type": "종합병원",
+    "address": "전북특별자치도 전주시 완산구 한두평3길 13",
+    "phone": "063-220-7200",
+    "departments": [
+      "내과",
+      "외과",
+      "정형외과",
+      "소아청소년과",
+      "산부인과"
+    ],
+    "sourceUrl": "https://www.jjhospital.co.kr/page/sub5_1",
+    "departmentSourceUrl": "https://www.jjhospital.co.kr/page/sub1_1",
+    "checkedAt": "2026-12-27",
+    "note": "등록 정보는 일부 진료과목을 포함하며 실제 진료 가능 여부는 방문 전 확인하세요."
+  },
+  {
+    "id": "jj04",
+    "region": "전주시",
+    "name": "대자인병원",
+    "type": "종합병원",
+    "address": "전북특별자치도 전주시 덕진구 견훤로 390",
+    "phone": "063-240-2000",
+    "departments": [
+      "내과",
+      "외과",
+      "정형외과",
+      "소아청소년과",
+      "가정의학과",
+      "치과"
+    ],
+    "sourceUrl": "https://www.jeonbuk.go.kr/board/view.jeonbuk?boardId=BBS_0000039&dataSid=333174&menuCd=DOM_000000104003002000&paging=ok&startPage=2",
+    "departmentSourceUrl": "https://www.designhospital.co.kr/dept",
+    "checkedAt": "2026-12-27",
+    "note": "등록 정보는 일부 진료과목을 포함하며 실제 진료 가능 여부는 방문 전 확인하세요."
+  },
+  {
+    "id": "jj05",
+    "region": "전주시",
+    "name": "호성전주병원",
+    "type": "병원",
+    "address": "전북특별자치도 전주시 덕진구 동부대로 895",
+    "phone": "063-240-8800",
+    "departments": [
+      "내과",
+      "외과",
+      "정형외과",
+      "신경과",
+      "신경외과",
+      "비뇨의학과"
+    ],
+    "sourceUrl": "https://www.hsjjhosp.co.kr/page/sub5_1",
+    "departmentSourceUrl": "https://www.hsjjhosp.co.kr/page/sub5_1",
+    "checkedAt": "2026-12-27",
+    "note": "등록 정보는 일부 진료과목을 포함하며 실제 진료 가능 여부는 방문 전 확인하세요."
+  },
+  {
+    "id": "wj01",
+    "region": "완주군",
+    "name": "의료법인 일암의료재단 고려병원",
+    "type": "병원",
+    "address": "전북특별자치도 완주군 삼례읍 동학로 21-0",
+    "phone": "063-290-0114",
+    "departments": [
+      "가정의학과"
+    ],
+    "sourceUrl": "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM2MSMkMSMkNiMkOTkkMzgxMzUxIzExIyQxIyQ3IyQwMyQyNjE4MzIjNjEjJDEjJDQjJDgz",
+    "departmentSourceUrl": "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM2MSMkMSMkNiMkOTkkMzgxMzUxIzExIyQxIyQ3IyQwMyQyNjE4MzIjNjEjJDEjJDQjJDgz",
+    "checkedAt": "2026-12-27",
+    "note": "확인된 전문과목만 검색용으로 수록. 신고된 과목이더라도 전문의 수가 0인 항목은 검색에서 제외함. 방문 전 문의."
+  },
+  {
+    "id": "wj02",
+    "region": "완주군",
+    "name": "고려가정의학과의원",
+    "type": "의원",
+    "address": "전북특별자치도 완주군 봉동읍 봉동로 145",
+    "phone": "063-261-7233",
+    "departments": [
+      "가정의학과"
+    ],
+    "sourceUrl": "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM2MSMkMiMkNiMkMDAkMzgxOTYxIzMxIyQxIyQzIyQ5MiQzNjE4MzIjNjEjJDEjJDgjJDgz",
+    "departmentSourceUrl": "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM2MSMkMiMkNiMkMDAkMzgxOTYxIzMxIyQxIyQzIyQ5MiQzNjE4MzIjNjEjJDEjJDgjJDgz",
+    "checkedAt": "2026-12-27",
+    "note": "등록 정보는 일부 진료과목을 포함하며 실제 진료 가능 여부는 방문 전 확인하세요."
+  },
+  {
+    "id": "wj03",
+    "region": "완주군",
+    "name": "한길병원",
+    "type": "정신병원",
+    "address": "전북특별자치도 완주군 봉동읍 낙평장기로 43-0",
+    "phone": "063-260-9900",
+    "departments": [
+      "정신건강의학과",
+      "가정의학과"
+    ],
+    "sourceUrl": "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM2MSMkMSMkNiMkOTkkNTgxOTYxIzExIyQxIyQzIyQ4OSQyNjE0ODEjNTEjJDEjJDIjJDgz",
+    "departmentSourceUrl": "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM2MSMkMSMkNiMkOTkkNTgxOTYxIzExIyQxIyQzIyQ4OSQyNjE0ODEjNTEjJDEjJDIjJDgz",
+    "checkedAt": "2026-12-27",
+    "note": "등록 정보는 일부 진료과목을 포함하며 실제 진료 가능 여부는 방문 전 확인하세요."
+  },
+  {
+    "id": "wj04",
+    "region": "완주군",
+    "name": "완주군보건소",
+    "type": "보건소",
+    "address": "전북특별자치도 완주군 삼례읍 삼봉8로 10-10",
+    "phone": "063-290-3003",
+    "departments": [],
+    "sourceUrl": "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM2MSMkMSMkNiMkOTIkMzgxMzUxIzExIyQxIyQzIyQ3OSQzNjE4MzIjNjEjJDEjJDgjJDgz",
+    "departmentSourceUrl": "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM2MSMkMSMkNiMkOTIkMzgxMzUxIzExIyQxIyQzIyQ3OSQzNjE4MzIjNjEjJDEjJDgjJDgz",
+    "checkedAt": "2026-12-27",
+    "note": "심평원 주소 기준. 군 보건소 홈페이지의 도로명 표기(10-0)와 상이하여 방문 전에 전화로 주소 확인."
+  },
+  {
+    "id": "wj05",
+    "region": "완주군",
+    "name": "봉동보건지소",
+    "type": "보건지소",
+    "address": "전북특별자치도 완주군 봉동읍 봉동로 122",
+    "phone": "063-290-3102",
+    "departments": [
+      "일반진료"
+    ],
+    "sourceUrl": "https://www.wanju.go.kr/health/health/index.9is?contentUid=ff808081898ba9ba018a216a8c0e05e7",
+    "departmentSourceUrl": "https://www.wanju.go.kr/health/health/index.9is?contentUid=ff808081898ba9ba018a216a8c0e05e7",
+    "checkedAt": "2026-12-27",
+    "note": "등록 정보는 일부 진료과목을 포함하며 실제 진료 가능 여부는 방문 전 확인하세요."
+  },
+  {
+    "id": "wj06",
+    "region": "완주군",
+    "name": "고산보건지소",
+    "type": "보건지소",
+    "address": "전북특별자치도 완주군 고산면 고산로 69-13",
+    "phone": "063-290-3144",
+    "departments": [
+      "일반진료"
+    ],
+    "sourceUrl": "https://www.wanju.go.kr/health/index.9is?contentUid=ff808081898ba9ba018a216a8c7205ec",
+    "departmentSourceUrl": "https://www.wanju.go.kr/health/index.9is?contentUid=ff808081898ba9ba018a216a8c7205ec",
+    "checkedAt": "2026-12-27",
+    "note": "등록 정보는 일부 진료과목을 포함하며 실제 진료 가능 여부는 방문 전 확인하세요."
+  }
+]
